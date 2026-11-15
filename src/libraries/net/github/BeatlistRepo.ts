@@ -6,7 +6,7 @@ const TEST = false;
 
 export default class BeatlistRepo {
   private static readonly baseUri: string =
-    "https://raw.githubusercontent.com/ibillingsley/beatlist";
+    "https://raw.githubusercontent.com/iza-ttv/beatlist";
 
   private static readonly changelogUri: string = "/master/CHANGELOG.md";
 

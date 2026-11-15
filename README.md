@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/ibillingsley/beatlist/releases/latest">
+  <a href="https://github.com/iza-ttv/beatlist/releases/latest">
     <img src="src/assets/title_white.png" width="256px" alt="logo">
   </a>
 </p>
@@ -22,7 +22,7 @@ Beatlist is an app that manages playlists and beatmaps for the game Beat Saber.
 
 # Installation
 
-1. [Download](https://github.com/ibillingsley/beatlist/releases) and execute the latest version.
+1. [Download](https://github.com/iza-ttv/beatlist/releases) and execute the latest version.
 2. Insert manually or use the detector to set the **installation path** of Beat Saber in **settings**
 3. **Scan** your beatmaps/playlists library in settings through the scan button.
 4. Enjoy !
@@ -61,7 +61,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the details of each release.
 
 ```bash
 # Clone the project
-git clone https://github.com/ibillingsley/beatlist.git
+git clone https://github.com/iza-ttv/beatlist.git
 cd beatlist
 
 # Install dependencies
